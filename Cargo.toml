@@ -1,6 +1,6 @@
 [package]
 name = "quote"
-version = "0.1.0"
+version = "0.2.0"
 description = "Quote text from stdin or files in email-reply style by prefixing each line with '>'."
 authors = ["TAKAHASHI Satoshi <hikobae@gmail.com>"]
 edition = "2024"
