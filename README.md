@@ -28,7 +28,10 @@ quote input.txt
 
 ## License
 
-MIT License
+This project is licensed under the MIT License.
+
+Third-party dependency licenses are listed in
+[LICENSE-THIRD-PARTY.md](LICENSE-THIRD-PARTY.md).
 
 ## Author
 
