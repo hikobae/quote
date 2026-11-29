@@ -11,7 +11,7 @@ readme = "README.md"
 publish = false
 
 [package.metadata.winresource]
-LegalCopyright = "(C) TAKAHASHI Satoshi 2025"
+LegalCopyright = "(C) TAKAHASHI Satoshi 2025-2026"
 
 [dev-dependencies]
 assert_cmd = "2.0.17"
