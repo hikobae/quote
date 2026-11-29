@@ -3,3 +3,5 @@
 * text=auto eol=lf
 *.rs rust diff=rust
 Cargo.lock linguist-generated=false
+*.bat text eol=crlf
+*.cmd text eol=crlf
